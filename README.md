@@ -23,3 +23,7 @@ Em **Opções** dá para trocar a hotkey (outra lateral, botão do meio ou uma t
 ## Compilar
 
 Rode `build.cmd`. Ele usa o compilador C# que já vem no Windows (.NET Framework 4).
+
+## Licença
+
+[MIT](LICENSE)
